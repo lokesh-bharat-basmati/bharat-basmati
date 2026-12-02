@@ -1,0 +1,59 @@
+.placeholder-main {
+  min-height: 470px;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 68px 24px;
+  background:
+    radial-gradient(ellipse at 50% 15%, rgba(205, 183, 135, 0.15), transparent 55%),
+    var(--paper);
+}
+
+.placeholder-card {
+  width: min(100%, 680px);
+  padding: clamp(38px, 7vw, 72px);
+  border: 1px solid rgba(176, 145, 82, 0.36);
+  background: rgba(255, 253, 248, 0.73);
+  text-align: center;
+}
+
+.placeholder-card .eyebrow {
+  justify-content: center;
+  margin: 0 0 19px;
+}
+
+.placeholder-card h1 {
+  margin: 0;
+  color: var(--wine);
+  font-family: var(--serif);
+  font-size: clamp(2.8rem, 7vw, 4.8rem);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 0.99;
+}
+
+.placeholder-card > p:not(.eyebrow) {
+  max-width: 440px;
+  margin: 20px auto 25px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.placeholder-card > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--wine);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.placeholder-card > a:hover {
+  color: var(--forest);
+}
+
+.placeholder-card > a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}

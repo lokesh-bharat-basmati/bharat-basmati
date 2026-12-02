@@ -1,0 +1,64 @@
+:root {
+  font-family:
+    'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  color: #32272a;
+  background: #f8f4ec;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --wine: #401b26;
+  --wine-dark: #2b131a;
+  --forest: #294730;
+  --gold: #b89a5c;
+  --gold-light: #e3cf9f;
+  --paper: #f8f4ec;
+  --paper-light: #fffdf8;
+  --ink: #32272a;
+  --ink-soft: #63565a;
+  --muted: #756b68;
+  --serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+
+  color-scheme: light;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 125px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--paper);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(184, 154, 92, 0.28);
+  color: var(--wine-dark);
+}
+
+:focus-visible {
+  outline-color: var(--gold);
+}

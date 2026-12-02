@@ -1,0 +1,6 @@
+.home-main {
+  flex: 1;
+  background:
+    radial-gradient(ellipse at 83% 18%, rgba(205, 183, 135, 0.13), transparent 34%),
+    var(--paper);
+}
