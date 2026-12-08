@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import Header from './components/header/Header.jsx'
 import Footer from './components/footer/Footer.jsx'
 import HomePage from './components/home/HomePage.jsx'
+import EnquiryWidget from './components/enquiry-widget/EnquiryWidget.jsx'
 import PagePlaceholder from './components/pages/PagePlaceholder.jsx'
 import { pageContent } from './data/siteRoutes.js'
 import './App.css'
@@ -52,6 +53,7 @@ function App() {
         <PagePlaceholder page={page} onNavigate={navigate} />
       )}
       <Footer onNavigate={navigate} />
+      {pathname === '/' && <EnquiryWidget />}
     </div>
   )
 }
